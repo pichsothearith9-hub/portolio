@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Academy | Learn & Practice</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            PICH<span>SOTHEARITH</span>
+        </a>
+
+        <div class="nav-right">
+            <span>Learn CSS in Khmer</span>
+            <div class="avatar">PS</div>
+        </div>
+    </header>
+
+    <div class="app-layout">
+
+        <aside class="sidebar">
+            <p class="side-title">LEARNING MENU</p>
+
+            <a href="#home" class="side-link active">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </a>
+
+            <a href="#lessons" class="side-link">
+                <i class="fa-solid fa-book-open"></i> CSS Lessons
+            </a>
+
+            <a href="#practice" class="side-link">
+                <i class="fa-solid fa-code"></i> Code Practice
+            </a>
+
+            <a href="#progress">
+                <i class="fa-solid fa-chart-line"></i> My Progress
+            </a>
+
+            <div class="sidebar-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>Keep Learning!</h3>
+                <p>Practice every day and become a professional Web Developer.</p>
+                <a href="#lessons">Start Learning →</a>
+            </div>
+        </aside>
+
+        <main class="main-content" id="home">
+
+            <section class="hero">
+                <div>
+                    <span class="eyebrow">WELCOME TO CSS ACADEMY</span>
+                    <h1>Learn CSS.<br><span>Build Anything.</span></h1>
+                    <p>
+                        រៀន CSS ពីកម្រិតដំបូងរហូតដល់កម្រិតខ្ពស់។
+                        សិក្សាមេរៀន អនុវត្តកូដ និងសាកល្បងចំណេះដឹង
+                        នៅក្នុងវេបសាយតែមួយ។
+                    </p>
+                    <a href="#lessons" class="primary-btn">
+                        Start Learning <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="hero-icon">
+                    <i class="fa-brands fa-css3-alt"></i>
+                </div>
+            </section>
+
+            <section class="stats" id="progress">
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-book"></i>
+                    </div>
+                    <div>
+                        <h2 id="totalLessons">30</h2>
+                        <p>Total Lessons</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <div>
+                        <h2 id="completedCount">0</h2>
+                        <p>Completed</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <div>
+                        <h2 id="progressPercent">0%</h2>
+                        <p>Your Progress</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section id="lessons">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">YOUR LEARNING PATH</span>
+                        <h2>CSS Learning Path</h2>
+                        <p>ជ្រើសរើសកម្រិតដែលអ្នកចង់រៀន</p>
+                    </div>
+
+                    <input type="search" id="searchInput" placeholder="Search lessons...">
+                </div>
+
+                <div class="level-tabs">
+                    <button class="level-btn active" data-level="all">All Lessons</button>
+                    <button class="level-btn" data-level="Beginner">Beginner</button>
+                    <button class="level-btn" data-level="Intermediate">Intermediate</button>
+                    <button class="level-btn" data-level="Advanced">Advanced</button>
+                </div>
+
+                <div id="lessonContainer"></div>
+
+            </section>
+
+            <section class="practice-section" id="practice">
+
+                <div class="practice-header">
+                    <div>
+                        <span class="eyebrow">HANDS-ON PRACTICE</span>
+                        <h2>CSS Playground</h2>
+                        <p>សរសេរកូដ CSS និងមើលលទ្ធផលផ្ទាល់</p>
+                    </div>
+
+                    <span class="live-label">
+                        <i class="fa-solid fa-circle"></i> LIVE PREVIEW
+                    </span>
+                </div>
+
+                <div class="editor-layout">
+
+                    <div class="editor-panel">
+                        <div class="editor-title">
+                            <span><i class="fa-brands fa-css3-alt"></i> style.css</span>
+                            <span>CSS EDITOR</span>
+                        </div>
+
+                        <textarea id="cssEditor" spellcheck="false">.demo-card {
+    background: linear-gradient(135deg, #6657e8, #9b6bfa);
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    font-family: Arial;
+    box-shadow: 0 12px 30px #6657e855;
+}
+
+.demo-card button {
+    background: white;
+    color: #6657e8;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}</textarea>
+                    </div>
+
+                    <div class="preview-panel">
+                        <div class="editor-title">
+                            <span><i class="fa-solid fa-eye"></i> Live Preview</span>
+                            <span>RESULT</span>
+                        </div>
+
+                        <iframe id="preview" title="CSS Preview"></iframe>
+                    </div>
+
+                </div>
+
+                <div class="editor-actions">
+                    <button class="run-btn" id="runCode">
+                        <i class="fa-solid fa-play"></i> Run Code
+                    </button>
+
+                    <button id="resetCode">
+                        <i class="fa-solid fa-rotate-left"></i> Reset
+                    </button>
+
+                    <button id="copyCode">
+                        <i class="fa-regular fa-copy"></i> Copy CSS
+                    </button>
+                </div>
+
+                <p class="practice-tip">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    សាកល្បងប្ដូរ background, padding, border-radius និង box-shadow។
+                </p>
+
+            </section>
+
+            <footer>
+                <p>© 2026 CSS Academy | Learn • Practice • Improve</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- LESSON MODAL -->
+    <div class="modal" id="lessonModal">
+        <div class="modal-box">
+
+            <div class="modal-header">
+                <div>
+                    <span id="modalLevel">BEGINNER</span>
+                    <h2 id="modalTitle">CSS Introduction</h2>
+                </div>
+
+                <button id="closeModal" class="close-btn">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="modal-body" id="modalBody"></div>
+
+            <div class="modal-footer">
+                <button id="prevLesson">← Previous</button>
+                <button id="completeLesson">✓ Complete Lesson</button>
+                <button id="nextLesson">Next →</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
